@@ -28,6 +28,21 @@
 ![image](https://github.com/joycodewu/react-native.cn/assets/99854523/f381e4fa-4e2c-4f85-b965-885b2659f094)
 ![image](https://github.com/joycodewu/react-native.cn/assets/99854523/30a4aeeb-0144-4234-8e73-7317cda6b2aa)
 
+dispatchMessage会向render线程发起一次任务,android.os.MessageQueue.next会进行一次任务同步,这里每次都会向render发起一次任务
+![image](https://github.com/joycodewu/react-native.cn/assets/99854523/5c9fe4f2-a309-4b79-aa08-a3841c47bfe8)
+render线程的具体任务就是在调用gpu和loop中循环往复
+![image](https://github.com/joycodewu/react-native.cn/assets/99854523/b50450d9-6e7b-4bef-88cc-709e605abc51)
+
+3.mqt_js
+![image](https://github.com/joycodewu/react-native.cn/assets/99854523/e4772805-f954-484b-9f29-178565a302d3)
+其实和render线程也类似,通过bridge(libjni)调用libhermes这样的形式
+
+
+写一个定时器自动加载页面的app,然后抓取其中的函数
+在结果中屏蔽掉不想看的内容,把图片穿起来
+完成上述任务之后,再用debugso版本的再profile一遍
+
+
 
 
 
