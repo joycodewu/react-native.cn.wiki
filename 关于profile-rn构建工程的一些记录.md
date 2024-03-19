@@ -23,6 +23,11 @@
 1.2开始doframe
 ![image](https://github.com/joycodewu/react-native.cn/assets/99854523/979615dc-88bf-478e-852c-0bcea0f65d6c)
 
+2.RenderThread
+如图所示,在doframe中,会调用一个android.view.ViewRootImpl.draw函数,HardwareRender.syncAndDrawFrame是和render线程中渲染任务同步发起的
+![image](https://github.com/joycodewu/react-native.cn/assets/99854523/f381e4fa-4e2c-4f85-b965-885b2659f094)
+![image](https://github.com/joycodewu/react-native.cn/assets/99854523/30a4aeeb-0144-4234-8e73-7317cda6b2aa)
+
 
 
 
