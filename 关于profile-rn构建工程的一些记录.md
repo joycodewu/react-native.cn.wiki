@@ -12,3 +12,17 @@
 
 目前最大的问题就是粒度太细了,无法将这些和类似于invokeCallback这种粒度的函数对应起来
 ![image](https://github.com/joycodewu/react-native.cn/assets/99854523/301c362c-a786-4ddb-9e82-aa6c4bfad5c2)
+
+
+### 记录waterfall的一次调用栈
+
+1.UIMananger
+1.1处理事件分发,第一颗树中全部是事件分发相关的函数
+![image](https://github.com/joycodewu/react-native.cn/assets/99854523/99b28e90-0cbb-4160-973e-66d96fdf04d8)
+![image](https://github.com/joycodewu/react-native.cn/assets/99854523/92ba5e30-0bef-4a06-ae87-96610ae7ae81)
+1.2开始doframe
+![image](https://github.com/joycodewu/react-native.cn/assets/99854523/979615dc-88bf-478e-852c-0bcea0f65d6c)
+
+
+
+
