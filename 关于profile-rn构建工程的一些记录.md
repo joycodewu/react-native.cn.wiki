@@ -42,6 +42,9 @@ render线程的具体任务就是在调用gpu和loop中循环往复
 在结果中屏蔽掉不想看的内容,把图片穿起来
 完成上述任务之后,再用debugso版本的再profile一遍
 
+以下是hermes引擎执行的trace图,应该就是从这里开始的
+![image](https://github.com/joycodewu/react-native.cn/assets/99854523/f9ae54a7-d8fc-46ae-be15-94f7ffb6a188)
+
 
 
 
